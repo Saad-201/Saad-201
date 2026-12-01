@@ -63,7 +63,7 @@ export default function Home() {
 
       <section className="hero shell" id="top">
         <div className="hero-copy">
-          <div className="eyebrow"><span className="status-dot" /> OPEN TO JUNIOR SOFTWARE OPPORTUNITIES</div>
+          <div className="eyebrow"><span className="status-dot" /> OPEN TO SOFTWARE DEVELOPER OPPORTUNITIES</div>
           <h1>Building thoughtful<br /><span>digital experiences.</span></h1>
           <p className="hero-lede">I'm Saad, a software developer and Electronics & Communication Engineering graduate interested in building useful web and mobile applications.</p>
           <div className="hero-actions">
