@@ -164,10 +164,6 @@ export default function Home() {
         <div className="shell">
           <div className="section-label"><span>05</span> / CONTACT</div>
           <div className="footer-main"><h2>Have a project<br />in <span>mind?</span></h2><a className="contact-button" href="mailto:saad.shallan201@gmail.com">Let's connect <span>↗</span></a></div>
-          <div className="contact-details">
-            <a href="tel:+201023616207"><span>PHONE</span>+201023616207</a>
-            <a href="mailto:saad.shallan201@gmail.com"><span>EMAIL</span>saad.shallan201@gmail.com</a>
-          </div>
           <div className="footer-bottom"><a className="brand" href="#top"><span className="brand-mark">S.</span> SAAD SHALLAN</a><span>© {new Date().getFullYear()} SAAD SHALLAN</span><div><a href="https://www.linkedin.com/in/saad-shallan-b3a330315/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/Saad-201" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="mailto:saad.shallan201@gmail.com">EMAIL ↗</a></div></div>
         </div>
       </footer>
